@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rosemary letter</title>
+    <script src="/reflect.js"></script>
+    <script>
+      // reflect.js declares `class Scheme` in the classic-script scope.
+      // ES modules cannot see that binding, so publish it.
+      globalThis.Scheme = Scheme;
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
