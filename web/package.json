@@ -1,0 +1,26 @@
+{
+  "name": "rosemary-letter",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 4173",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "test": "playwright test"
+  },
+  "dependencies": {
+    "@bmv437/veilid-wasm": "^0.5.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.49",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^4.7.0",
+    "playwright": "1.49",
+    "typescript": "5.7",
+    "vite": "^6.4.6"
+  }
+}
